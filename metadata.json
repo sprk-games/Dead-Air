@@ -1,0 +1,6 @@
+{
+  "name": "Dead Air",
+  "description": "3D co-op radio station and underground tunnel horror game with dynamic shadow-based sound triggers in vanilla JS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

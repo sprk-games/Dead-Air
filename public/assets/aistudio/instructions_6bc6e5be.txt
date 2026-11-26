@@ -1,0 +1,8 @@
+Asset organization instructions for AI contributors
+
+- Keep models, textures, and audio files used by the project in their respective folders: models/, textures/, and audio/.
+- An asset is in use if it is referenced by the application or another asset that the application uses. Before moving a file, check all relevant code and asset references.
+- Move unused models, textures, and audio files into the matching subfolder under warehouse/: warehouse/models/, warehouse/textures/, or warehouse/audio/.
+- If an asset in warehouse/ is needed again, move it back into its respective active folder and update any references to its path.
+- Preserve filenames and directory structure when moving assets where possible. Do not delete assets; keep them in the active folders or warehouse/.
+- Do not move an asset that is needed by the current change or while its references are being updated.
